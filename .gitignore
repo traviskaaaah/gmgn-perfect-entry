@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.log
+.env
+data/*.db
+data/*.db-journal
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# GMGN API Keys
+keys/
+*.key
