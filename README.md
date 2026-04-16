@@ -104,7 +104,7 @@ Score < 60:  🔴 AVOID - Too risky
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/gmgn-perfect-entry.git
+git clone https://github.com/traviskaaaah/gmgn-perfect-entry.git
 cd gmgn-perfect-entry
 ```
 
